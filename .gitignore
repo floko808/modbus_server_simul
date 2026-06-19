@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+build_win/
+dist/
+dist_win/
+*.egg-info/
