@@ -5,6 +5,12 @@ All notable changes to the Modbus Server Simulator are documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.0.3] - 2026-06-25
+
+### Added
+- `THIRD_PARTY_LICENSES` file with full license texts for all bundled dependencies
+  (pymodbus, pyserial, Python standard library) for license compliance.
+
 ## [0.0.2] - 2026-06-19
 
 ### Added

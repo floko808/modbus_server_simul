@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Version: 0.0.3
 # Copyright (c) 2026, Fabio Barros. All rights reserved.
 # SPDX-License-Identifier: BSD-3-Clause
 # USE AT YOUR OWN RISK — see LICENSE file for full terms.
